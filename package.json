@@ -1,0 +1,13 @@
+{
+  "name": "js-hw24",
+  "version": "6.7.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node main.js"
+  },
+  "keywords": [],
+  "author": "Vladyslav Buianov",
+  "license": "ISC",
+  "description": "This is just a normal description"
+}
